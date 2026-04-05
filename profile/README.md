@@ -1,9 +1,20 @@
 ### Nyktora Group
 
-We build developer tools that solve problems we hit daily.
+Privacy-first tools and developer utilities. Each product solves one problem completely.
 
-| Project | What it does | Status |
+#### Open Source
+
+| Project | Description | Install |
+|---------|-------------|---------|
+| **[noctrace](https://github.com/nyktora/noctrace)** | Chrome DevTools-style waterfall visualizer for Claude Code sessions. Context health grading, token drift detection, sub-agent tracing. Zero config, zero cloud. | `npx noctrace` |
+
+#### Products
+
+| Product | Description | Status |
 |---------|-------------|--------|
-| [noctrace](https://github.com/nyktora/noctrace) | Waterfall visualizer + context rot detection for Claude Code | Active |
+| **[SVGMint](https://svgmint.com)** | AI-powered SVG asset generator for developers and designers | Live |
+| **[Nykto VPN](https://nykto.app)** | Private, no-logs VPN with modern encryption | In development |
 
-[nyktora.com](https://nyktora.com)
+---
+
+[nyktora.com](https://nyktora.com) · hello@nyktora.com
